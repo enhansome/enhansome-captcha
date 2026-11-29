@@ -70,7 +70,7 @@
             "open_issues": 50,
             "owner": "ambethia",
             "repo": "recaptcha",
-            "stars": 2004,
+            "stars": 2003,
             "topics": [
               "captcha",
               "rails",
@@ -171,11 +171,11 @@
             "id": 1124476057,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T04:47:34Z",
+            "last_commit": "2026-11-29T01:56:47Z",
             "open_issues": 3,
             "owner": "WebDecoy",
             "repo": "FCaptcha",
-            "stars": 292,
+            "stars": 293,
             "topics": [
               "ai-bot-detection",
               "anti-bot",
@@ -255,7 +255,7 @@
             "open_issues": 9,
             "owner": "mojocn",
             "repo": "base64Captcha",
-            "stars": 2363,
+            "stars": 2364,
             "topics": [
               "anti-spam",
               "arithmetic-captcha",
@@ -563,7 +563,7 @@
                 "open_issues": 52,
                 "owner": "dessant",
                 "repo": "buster",
-                "stars": 9412,
+                "stars": 9414,
                 "topics": [
                   "browser-extension",
                   "captcha",
@@ -1159,10 +1159,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T17:22:14Z",
-            "open_issues": 488,
+            "open_issues": 489,
             "owner": "tesseract-ocr",
             "repo": "tesseract",
-            "stars": 77706,
+            "stars": 77712,
             "topics": [
               "hacktoberfest",
               "lstm",
@@ -1329,7 +1329,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:46:37.136Z",
+    "last_updated": "2026-11-29T13:53:18.169Z",
     "original_repository_info": {
       "archived": false,
       "description": ":key: Curated list of awesome captcha libraries and crack tools.",
