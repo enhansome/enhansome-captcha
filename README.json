@@ -16,7 +16,7 @@
             "language": "PHP",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-19T11:22:51Z",
-            "open_issues": 1,
+            "open_issues": 4,
             "owner": "google",
             "repo": "recaptcha",
             "stars": 3581,
@@ -123,7 +123,7 @@
             "open_issues": 2,
             "owner": "Gregwar",
             "repo": "Captcha",
-            "stars": 1823,
+            "stars": 1824,
             "topics": [
               "anti-bot",
               "anti-spam",
@@ -171,11 +171,11 @@
             "id": 1124476057,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T13:57:07Z",
+            "last_commit": "2026-11-30T20:26:24Z",
             "open_issues": 3,
             "owner": "WebDecoy",
             "repo": "FCaptcha",
-            "stars": 295,
+            "stars": 297,
             "topics": [
               "ai-bot-detection",
               "anti-bot",
@@ -452,7 +452,7 @@
             "id": 735001425,
             "language": "Go",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T07:20:38Z",
+            "last_commit": "2026-12-01T01:43:43Z",
             "open_issues": 6,
             "owner": "PrivateCaptcha",
             "repo": "PrivateCaptcha",
@@ -563,7 +563,7 @@
                 "open_issues": 52,
                 "owner": "dessant",
                 "repo": "buster",
-                "stars": 9414,
+                "stars": 9421,
                 "topics": [
                   "browser-extension",
                   "captcha",
@@ -592,7 +592,7 @@
                 "open_issues": 67,
                 "owner": "kerlomz",
                 "repo": "captcha_trainer",
-                "stars": 3216,
+                "stars": 3215,
                 "topics": [
                   "captcha-recognition",
                   "ocr",
@@ -1159,10 +1159,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-30T06:56:35Z",
-            "open_issues": 488,
+            "open_issues": 490,
             "owner": "tesseract-ocr",
             "repo": "tesseract",
-            "stars": 77731,
+            "stars": 77748,
             "topics": [
               "hacktoberfest",
               "lstm",
@@ -1191,7 +1191,7 @@
             "open_issues": 37,
             "owner": "mbi",
             "repo": "django-simple-captcha",
-            "stars": 1419,
+            "stars": 1420,
             "topics": [
               "captcha",
               "django",
@@ -1329,7 +1329,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T16:25:33.873Z",
+    "last_updated": "2026-12-01T23:20:48.718Z",
     "original_repository_info": {
       "archived": false,
       "description": ":key: Curated list of awesome captcha libraries and crack tools.",
@@ -1341,7 +1341,7 @@
       "open_issues": 17,
       "owner": "ZYSzys",
       "repo": "awesome-captcha",
-      "stars": 1445,
+      "stars": 1446,
       "topics": [
         "awesome",
         "awesome-list",
