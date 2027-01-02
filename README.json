@@ -15,11 +15,11 @@
             "id": 24650294,
             "language": "PHP",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-19T11:22:51Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-29T12:51:41Z",
+            "open_issues": 2,
             "owner": "google",
             "repo": "recaptcha",
-            "stars": 3581,
+            "stars": 3589,
             "topics": [
               "abuse",
               "recaptcha",
@@ -44,7 +44,7 @@
             "open_issues": 133,
             "owner": "mewebstudio",
             "repo": "captcha",
-            "stars": 2589,
+            "stars": 2586,
             "topics": [
               "captcha",
               "laravel",
@@ -70,7 +70,7 @@
             "open_issues": 50,
             "owner": "ambethia",
             "repo": "recaptcha",
-            "stars": 2003,
+            "stars": 2006,
             "topics": [
               "captcha",
               "rails",
@@ -97,7 +97,7 @@
             "open_issues": 55,
             "owner": "anhskohbo",
             "repo": "no-captcha",
-            "stars": 1847,
+            "stars": 1845,
             "topics": [
               "captcha",
               "captcha-recaptcha",
@@ -119,11 +119,11 @@
             "id": 7339809,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-09-01T15:17:16Z",
+            "last_commit": "2026-12-15T10:59:28Z",
             "open_issues": 2,
             "owner": "Gregwar",
             "repo": "Captcha",
-            "stars": 1824,
+            "stars": 1828,
             "topics": [
               "anti-bot",
               "anti-spam",
@@ -171,31 +171,31 @@
             "id": 1124476057,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-03T02:23:23Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-30T01:24:03Z",
+            "open_issues": 2,
             "owner": "WebDecoy",
             "repo": "FCaptcha",
-            "stars": 302,
+            "stars": 331,
             "topics": [
+              "ai-agent-detection",
+              "ai-agents",
               "ai-bot-detection",
               "anti-bot",
               "behavioral-analysis",
               "bot-detection",
+              "browser-use",
               "captcha",
               "fingerprinting",
               "headless-browser-detection",
               "invisible-captcha",
               "nodejs",
+              "open-source",
               "playwright-detection",
               "proof-of-work",
-              "puppeteer-detection",
               "python",
-              "scraping-protection",
               "security",
-              "selenium-detector",
               "self-hosted",
               "tls-fingerprinting",
-              "vulnify",
               "web-security"
             ]
           },
@@ -255,7 +255,7 @@
             "open_issues": 9,
             "owner": "mojocn",
             "repo": "base64Captcha",
-            "stars": 2363,
+            "stars": 2358,
             "topics": [
               "anti-spam",
               "arithmetic-captcha",
@@ -287,7 +287,7 @@
             "open_issues": 4,
             "owner": "dchest",
             "repo": "captcha",
-            "stars": 2066,
+            "stars": 2065,
             "topics": [
               "audio-captchas",
               "captcha",
@@ -313,7 +313,7 @@
             "open_issues": 24,
             "owner": "produck",
             "repo": "svg-captcha",
-            "stars": 1932,
+            "stars": 1929,
             "topics": [
               "captcha",
               "captcha-alternative",
@@ -340,7 +340,7 @@
             "open_issues": 5,
             "owner": "lepture",
             "repo": "captcha",
-            "stars": 1098,
+            "stars": 1099,
             "topics": [
               "captcha"
             ]
@@ -430,7 +430,7 @@
             "open_issues": 11,
             "owner": "ArgoZhang",
             "repo": "SliderCaptcha",
-            "stars": 305,
+            "stars": 306,
             "topics": [
               "bootstrap",
               "captcha",
@@ -452,11 +452,11 @@
             "id": 735001425,
             "language": "Go",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T01:43:43Z",
+            "last_commit": "2027-01-02T10:13:51Z",
             "open_issues": 6,
             "owner": "PrivateCaptcha",
             "repo": "PrivateCaptcha",
-            "stars": 199,
+            "stars": 198,
             "topics": [
               "anti-abuse",
               "anti-bot",
@@ -489,7 +489,7 @@
             "open_issues": 0,
             "owner": "yocontra",
             "repo": "captchagen",
-            "stars": 183,
+            "stars": 182,
             "topics": []
           },
           "first_seen": "2026-08-28T17:02:52.513Z"
@@ -563,7 +563,7 @@
                 "open_issues": 52,
                 "owner": "dessant",
                 "repo": "buster",
-                "stars": 9425,
+                "stars": 9459,
                 "topics": [
                   "browser-extension",
                   "captcha",
@@ -592,7 +592,7 @@
                 "open_issues": 67,
                 "owner": "kerlomz",
                 "repo": "captcha_trainer",
-                "stars": 3215,
+                "stars": 3213,
                 "topics": [
                   "captcha-recognition",
                   "ocr",
@@ -614,11 +614,11 @@
                 "id": 82686448,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2022-02-25T08:48:08Z",
-                "open_issues": 50,
+                "last_commit": "2026-12-09T05:13:48Z",
+                "open_issues": 49,
                 "owner": "ypwhs",
                 "repo": "captcha_break",
-                "stars": 2819,
+                "stars": 2823,
                 "topics": [
                   "captcha",
                   "captcha-breaking",
@@ -650,7 +650,7 @@
                 "open_issues": 0,
                 "owner": "ecthros",
                 "repo": "uncaptcha",
-                "stars": 2806,
+                "stars": 2805,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:02:52.513Z"
@@ -727,7 +727,7 @@
                 "open_issues": 6,
                 "owner": "ptigas",
                 "repo": "simple-captcha-solver",
-                "stars": 606,
+                "stars": 605,
                 "topics": [
                   "captcha-solver",
                   "python"
@@ -778,7 +778,7 @@
                 "open_issues": 7,
                 "owner": "0b01",
                 "repo": "SimGAN-Captcha",
-                "stars": 437,
+                "stars": 436,
                 "topics": [
                   "captcha-solving",
                   "gan",
@@ -875,7 +875,7 @@
                 "open_issues": 0,
                 "owner": "zhengwh",
                 "repo": "captcha-svm",
-                "stars": 209,
+                "stars": 208,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:02:52.513Z"
@@ -942,7 +942,7 @@
                 "open_issues": 0,
                 "owner": "chxj1992",
                 "repo": "slide_captcha_cracker",
-                "stars": 141,
+                "stars": 140,
                 "topics": [
                   "canny-edge-detection",
                   "captcha",
@@ -995,7 +995,7 @@
                 "open_issues": 97,
                 "owner": "nickliqian",
                 "repo": "cnn_captcha",
-                "stars": 2876,
+                "stars": 2875,
                 "topics": [
                   "cnn",
                   "python",
@@ -1103,7 +1103,7 @@
                 "open_issues": 4,
                 "owner": "aaronshan",
                 "repo": "12306-captcha",
-                "stars": 288,
+                "stars": 286,
                 "topics": [
                   "12306",
                   "captcha",
@@ -1158,11 +1158,11 @@
             "id": 22887094,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T21:24:09Z",
-            "open_issues": 492,
+            "last_commit": "2027-01-02T06:51:34Z",
+            "open_issues": 525,
             "owner": "tesseract-ocr",
             "repo": "tesseract",
-            "stars": 77760,
+            "stars": 78198,
             "topics": [
               "hacktoberfest",
               "lstm",
@@ -1191,7 +1191,7 @@
             "open_issues": 37,
             "owner": "mbi",
             "repo": "django-simple-captcha",
-            "stars": 1420,
+            "stars": 1419,
             "topics": [
               "captcha",
               "django",
@@ -1216,7 +1216,7 @@
             "open_issues": 16,
             "owner": "wjcrowcroft",
             "repo": "MotionCAPTCHA",
-            "stars": 818,
+            "stars": 815,
             "topics": []
           },
           "first_seen": "2026-08-28T17:02:52.513Z"
@@ -1227,7 +1227,7 @@
           "description": "A plugin to make the process of creating a negative captcha in Rails much less painful.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "A plugin to make the process of creating a negative captcha in Rails much less painful",
             "homepage": null,
             "id": 21308,
@@ -1258,7 +1258,7 @@
             "open_issues": 20,
             "owner": "dapphp",
             "repo": "securimage",
-            "stars": 575,
+            "stars": 573,
             "topics": [
               "captcha"
             ]
@@ -1329,7 +1329,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T04:28:43.545Z",
+    "last_updated": "2027-01-02T11:48:52.159Z",
     "original_repository_info": {
       "archived": false,
       "description": ":key: Curated list of awesome captcha libraries and crack tools.",
@@ -1341,7 +1341,7 @@
       "open_issues": 17,
       "owner": "ZYSzys",
       "repo": "awesome-captcha",
-      "stars": 1446,
+      "stars": 1453,
       "topics": [
         "awesome",
         "awesome-list",
